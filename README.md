@@ -18,7 +18,7 @@
 | 1 | **Developer (เขียนโค้ดหลัก)** | นางสาวสโรชา เสาทอง | เขียนลอจิกเมธอด `check()` ส่วนรับค่า Input ใน `main()` และปรับปรุงโค้ดให้ผ่าน Unit Test ทั้งหมด | `Project/FizzBuzz.java` |
 | 2 | **Tester 1 (เทส Fizz & ตัวเลขปกติ)** | [ใส่ชื่อ - รหัสนักศึกษา คนที่ 2] | เขียน Unit Test ทดสอบกรณีตัวเลขปกติ (เช่น 1, 2) และกรณีตัวเลขที่หาร **3** ลงตัว (`Fizz`) | `Project/FizzBuzzTest.java` |
 | 3 | **Tester 2 (เทส Buzz)** | [ใส่ชื่อ - รหัสนักศึกษา คนที่ 3] | เขียน Unit Test ทดสอบกรณีตัวเลขที่หาร **5** ลงตัว (`Buzz`) เช่น 5, 10, 20 | `Project/FizzBuzzTest.java` |
-| 4 | **Tester 3 (เทส FizzBuzz & 1–100)** | นายปวริศร์ แพงมา | เขียน Unit Test ทดสอบกรณีหาร **3 และ 5** ลงตัว (`FizzBuzz`) และเขียนเทสวนลูปอัตโนมัติช่วง **1–100** | `Project/FizzBuzzTest.java` |
+| 4 | **Tester 3 (เทส FizzBuzz & 1–100)** | [ใส่ชื่อ - รหัสนักศึกษา คนที่ 3] | เขียน Unit Test ทดสอบกรณีหาร **3 และ 5** ลงตัว (`FizzBuzz`) และเขียนเทสวนลูปอัตโนมัติช่วง **1–100** | `Project/FizzBuzzTest.java` |
 
 ## โครงสร้างโฟลเดอร์ (Project Structure)
 - `Project/` : เก็บซอร์สโค้ดหลัก (`FizzBuzz.java`) และไฟล์ชุดทดสอบ (`FizzBuzzTest.java`)
