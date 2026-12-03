@@ -29,7 +29,7 @@ public class FizzBuzz {
         /*for (String item : generate1To100()) {
             System.out.println(item);
         }*/
-       Scanner scanner = new Scanner(System.in);
+        Scanner scanner = new Scanner(System.in);
         System.out.println("กรอกตัวเลขทีละตัว (พิมพ์ q เพื่อออก):");
 
         while (scanner.hasNextInt()) {
