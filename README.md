@@ -1,26 +1,36 @@
-# Lab3.3_fizzBuzz_section2
-# โปรเจกต์ Fizz Buzz (Lab 3.3 - Collaborative Development & TDD)
+# Team Workflow
 
-โปรเจกต์พัฒนาโปรแกรม **Fizz Buzz** ด้วยภาษา Java โดยใช้กระบวนการ **Test-Driven Development (TDD)** ร่วมกับ **JUnit 5** และทำงานร่วมกันเป็นทีมผ่านระบบควบคุมเวอร์ชัน Git และ GitHub
+## 1. Team Members and Responsibilities
 
-## เงื่อนไขการทำงานของโปรแกรม (Requirements)
-โปรแกรมจะรับค่าตัวเลขจำนวนเต็มเพื่อตรวจสอบเงื่อนไข และแสดงผลลัพธ์ดังนี้:
-- หากหาร **3 และ 5** ลงตัว แสดงคำว่า `"FizzBuzz"`
-- หากหาร **3** ลงตัว แสดงคำว่า `"Fizz"`
-- หากหาร **5** ลงตัว แสดงคำว่า `"Buzz"`
-- กรณีอื่นๆ ให้แสดงตัวเลขนั้นออกมาตามปกติ
+The team consists of four members. Each member is responsible for developing and testing a specific range of test cases for the FizzBuzz program (1–100).
 
-## การแบ่งหน้าที่ภายในทีม (Team Roles & Responsibilities)
-สมาชิกทั้งหมด 4 คน แบ่งหน้าที่เป็น **ผู้พัฒนาโค้ดหลัก (Developer) 1 คน** และ **ผู้เขียนชุดทดสอบ (Testers) 3 คน** ดังนี้:
+| No. | Team Member | Responsibilities |
+|---|---|---|
+| 1 | สโรชา เสาทอง | Main program and Test Cases 1–10 |
+| 2 | กัญญาวี ศรีเหรา | Test Cases 11–40 |
+| 3 | รสริน เมืองหงษ์ | Test Cases 41–70 |
+| 4 | ปวริศร์ แพงมา | Test Cases 71–100 |
 
-| ลำดับ | บทบาท (Role) | สมาชิก (ชื่อ - รหัสนักศึกษา) | หน้าที่รับผิดชอบ (Responsibilities) | ไฟล์ที่รับผิดชอบ |
-| :--- | :--- | :--- | :--- | :--- |
-| 1 | **Developer (เขียนโค้ดหลัก)** | นางสาวสโรชา เสาทอง | เขียนลอจิกเมธอด `check()` ส่วนรับค่า Input ใน `main()` และปรับปรุงโค้ดให้ผ่าน Unit Test ทั้งหมด | `Project/FizzBuzz.java` |
-| 2 | **Tester 1 (เทส Fizz & ตัวเลขปกติ)** | [ใส่ชื่อ - รหัสนักศึกษา คนที่ 2] | เขียน Unit Test ทดสอบกรณีตัวเลขปกติ (เช่น 1, 2) และกรณีตัวเลขที่หาร **3** ลงตัว (`Fizz`) | `Project/FizzBuzzTest.java` |
-| 3 | **Tester 2 (เทส Buzz)** | [ใส่ชื่อ - รหัสนักศึกษา คนที่ 3] | เขียน Unit Test ทดสอบกรณีตัวเลขที่หาร **5** ลงตัว (`Buzz`) เช่น 5, 10, 20 | `Project/FizzBuzzTest.java` |
-| 4 | **Tester 3 (เทส FizzBuzz & 1–100)** | [ใส่ชื่อ - รหัสนักศึกษา คนที่ 4] | เขียน Unit Test ทดสอบกรณีหาร **3 และ 5** ลงตัว (`FizzBuzz`) และเขียนเทสวนลูปอัตโนมัติช่วง **1–100** | `Project/FizzBuzzTest.java` |
+## 2. Team Workflow
 
-## โครงสร้างโฟลเดอร์ (Project Structure)
-- `Project/` : เก็บซอร์สโค้ดหลัก (`FizzBuzz.java`) และไฟล์ชุดทดสอบ (`FizzBuzzTest.java`)
-- `AboutMyTeam/` : เก็บไฟล์ `TeamWorkflow.md` อธิบายขั้นตอนการทำงานร่วมกันของทีม
-- `About_Author.md` : ข้อมูลผู้พัฒนาของสมาชิกแต่ละคน
+The team follows a branch-based development workflow using Git and GitHub to collaborate on the FizzBuzz project.
+
+1. **Create Team Repository:** Create a shared GitHub repository for the FizzBuzz project.
+2. **Create Individual Branches:** Each team member creates and uses their own branch to work independently.
+3. **Divide Responsibilities:** Assign different test case ranges to each member, while one member is responsible for the main program.
+4. **Develop and Test:** Each member develops their assigned work and runs tests on their own branch.
+5. **Commit and Push:** After completing the assigned work, each member commits their changes and pushes them to their own branch.
+6. **Review and Merge:** Once the work has been tested and verified, the changes are merged into the main branch to combine the team's work.
+7. **Final Testing:** Run the complete test suite to verify that the FizzBuzz program works correctly for numbers 1–100.
+
+## 3. Development Tools
+
+- Programming Language: Java
+- Testing Framework: JUnit 5
+- Version Control: Git
+- Collaboration Platform: GitHub
+- Build Tool: Maven
+
+## 4. Project Objective
+
+To develop a FizzBuzz program and create unit tests covering all numbers from 1 to 100 through collaborative development, individual branch management, and integration testing.
