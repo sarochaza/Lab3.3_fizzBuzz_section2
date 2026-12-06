@@ -101,6 +101,23 @@ public class FizzBuzzTest {
         assertEquals("Buzz", FizzBuzz.check(40));
     }
 
+    @Test
+    void testNumber41To70() {
+        for (int i = 41; i <= 70; i++) {
+            String expected;
 
+            if (i % 3 == 0 && i % 5 == 0) {
+                expected = "FizzBuzz";
+            } else if (i % 3 == 0) {
+                expected = "Fizz";
+            } else if (i % 5 == 0) {
+                expected = "Buzz";
+            } else {
+                expected = String.valueOf(i);
+            }
+
+            assertEquals(expected, FizzBuzz.check(i));
+        }
+    }
 
 }
