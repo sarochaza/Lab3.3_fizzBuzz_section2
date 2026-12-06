@@ -1,7 +1,7 @@
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import org.junit.jupiter.api.Test;
 
-public class FizzBuzzTest {
+public class FizzBuzzTest1_10 {
     @Test
     void test1() {
         assertEquals("1", FizzBuzz.check(1));
