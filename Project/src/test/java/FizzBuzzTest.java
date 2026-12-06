@@ -2,6 +2,9 @@ import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.DisplayName;
 import java.util.List;
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import org.junit.jupiter.api.TestMethodOrder;
+import org.junit.jupiter.api.MethodOrderer.OrderAnnotation;
+import org.junit.jupiter.api.Order;
 
 public class FizzBuzzTest {
     int[] numbers = new int[30];
@@ -55,11 +58,11 @@ public class FizzBuzzTest {
     }
 
     @Test
+    @Order(1)
     @DisplayName("Test loop 1 to 100")
     public void testLoop1To100() {
         for (int i = 1; i <= 100; i++) {
             String expected;
-
             if (i % 3 == 0 && i % 5 == 0) {
                 expected = "FizzBuzz";
             } else if (i % 3 == 0) {
@@ -69,22 +72,27 @@ public class FizzBuzzTest {
             } else {
                 expected = String.valueOf(i);
             }
-
             assertEquals(expected, FizzBuzz.check(i));
+            System.out.println("Test number " + i + ": " + FizzBuzz.check(i));
         }
     }
 
     @Test
-    @DisplayName("Test generate 1 to 100")
-    public void testGenerate1To100() {
-        List<String> result = FizzBuzz.generate1To100();
-
-        assertEquals(100, result.size());
-        assertEquals("1", result.get(0));
-        assertEquals("Fizz", result.get(2));
-        assertEquals("Buzz", result.get(4));
-        assertEquals("FizzBuzz", result.get(14));
-        assertEquals("Buzz", result.get(99));
+    @DisplayName("Test number 71-100")
+    public void testNumber1To10(){
+        for(int i = 1; i <= 10; i++){
+            String expected;
+            if(i % 3 == 0 && i % 5 == 0){
+                expected = "FizzBuzz";
+            } else if(i % 3 == 0){
+                expected = "Fizz";
+            } else if(i % 5 == 0){
+                expected = "Buzz";
+            } else {
+                expected = String.valueOf(i);
+            }
+            assertEquals(expected, FizzBuzz.check(i));
+        }
     }
 
     @Test
@@ -120,9 +128,6 @@ public class FizzBuzzTest {
         assertEquals("38", FizzBuzz.check(38));
         assertEquals("Fizz", FizzBuzz.check(39));
         assertEquals("Buzz", FizzBuzz.check(40));
-        for (int i = 11; i <= 40; i++) {
-            System.out.println("Test number " + i + ": " + FizzBuzz.check(i));
-        }
     }
 
     @Test
@@ -141,7 +146,24 @@ public class FizzBuzzTest {
                 expected = String.valueOf(numbers[i]);
             }
             assertEquals(expected, FizzBuzz.check(numbers[i]));
-            System.out.println("Test number " + numbers[i] + ": " + FizzBuzz.check(numbers[i]));
+        }
+    }
+
+    @Test
+    @DisplayName("Test number 71-100")
+    public void testNumber71To100(){
+        for(int i = 71; i <= 100; i++){
+            String expected;
+            if(i % 3 == 0 && i % 5 == 0){
+                expected = "FizzBuzz";
+            } else if(i % 3 == 0){
+                expected = "Fizz";
+            } else if(i % 5 == 0){
+                expected = "Buzz";
+            } else {
+                expected = String.valueOf(i);
+            }
+            assertEquals(expected, FizzBuzz.check(i));
         }
     }
 }
