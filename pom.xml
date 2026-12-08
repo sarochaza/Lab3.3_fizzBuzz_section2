@@ -16,8 +16,8 @@
     </properties>
 
     <build>
-        <sourceDirectory>${project.basedir}</sourceDirectory>
-        <testSourceDirectory>${project.basedir}</testSourceDirectory>
+        <sourceDirectory>${project.basedir}/Project</sourceDirectory>
+        <testSourceDirectory>${project.basedir}/Project</testSourceDirectory>
 
         <plugins>
             <plugin>
@@ -29,7 +29,7 @@
                         <id>default-compile</id>
                         <configuration>
                             <includes>
-                                <include>FizzBuzz.java</include>
+                                <include>**/FizzBuzz.java</include>
                             </includes>
                         </configuration>
                     </execution>
@@ -37,7 +37,7 @@
                         <id>default-testCompile</id>
                         <configuration>
                             <includes>
-                                <include>FizzBuzzTest.java</include>
+                                <include>**/FizzBuzzTest.java</include>
                             </includes>
                         </configuration>
                     </execution>
